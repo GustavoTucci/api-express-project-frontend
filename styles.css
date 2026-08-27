@@ -19,8 +19,9 @@
 }
 
 * { box-sizing: border-box; }
+html, body { min-height: 100%; overflow: hidden; }
 body { margin: 0; min-width: 320px; color: var(--ink); background: var(--paper); font-family: 'Space Grotesk', sans-serif; transition: color .25s ease, background-color .25s ease; }
-.page-shell { max-width: 1180px; min-height: 100vh; margin: auto; padding: 28px 7vw 36px; display: flex; flex-direction: column; }
+.page-shell { max-width: 1180px; height: 100vh; height: 100dvh; margin: auto; padding: 28px 7vw 36px; display: flex; flex-direction: column; overflow: hidden; }
 .topbar, .footer { display: flex; align-items: center; justify-content: space-between; }
 .topbar-actions { display: flex; align-items: center; gap: 20px; }
 .brand, .status, .footer, .label, .eyebrow, .timezone { font-family: 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .08em; }
@@ -48,7 +49,7 @@ button:hover { background: var(--ink); color: var(--lime); }
 .error { color: var(--error); font-size: .8rem; }
 @media (max-width: 600px) {
   .page-shell { padding: 22px 24px 28px; }
-  .hero { margin-top: 18vh; margin-bottom: 9vh; }
+  .hero { margin-top: 8vh; margin-bottom: 5vh; }
   h1 { font-size: clamp(3.6rem, 18vw, 6rem); }
   .time-panel { grid-template-columns: 1fr; gap: 22px; }
   .date-block { border-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 20px; }
