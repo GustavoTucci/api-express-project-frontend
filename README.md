@@ -28,7 +28,7 @@ window.API_URL = 'http://localhost:3000';
 Para produção, substitua pelo endereço público criado no Render:
 
 ```js
-window.API_URL = 'https://seu-backend.onrender.com';
+window.API_URL = 'https://api-express-project-backend.onrender.com';
 ```
 
 Não inclua uma barra (`/`) no final da URL.

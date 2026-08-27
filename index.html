@@ -8,13 +8,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    const savedTheme = localStorage.getItem('theme');
+    const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = savedTheme || preferredTheme;
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="page-shell">
     <header class="topbar">
       <p class="brand"><span class="brand-mark"></span> AGORA</p>
-      <p class="status"><span class="status-dot"></span><span id="status-text">Conectando</span></p>
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ativar tema escuro">Tema escuro</button>
+        <p class="status"><span class="status-dot"></span><span id="status-text">Conectando</span></p>
+      </div>
     </header>
 
     <section class="hero" aria-labelledby="page-title">
