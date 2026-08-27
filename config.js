@@ -1,1 +1,1 @@
-window.API_URL = 'http://localhost:3000';
+window.API_URL = 'https://api-express-project-backend.onrender.com';
